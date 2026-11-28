@@ -1,6 +1,6 @@
 # ORCL Quantitative Investment & AI Valuation Lab - Research Report
 
-**Oracle Corporation (NYSE: ORCL)** | price $107.13 at the 2026-11-27 close | latest reported quarter FY27 Q1 (ended 2026-08-31) | consensus snapshot 2026-11-28 | generated 2026-11-28 04:05 UTC
+**Oracle Corporation (NYSE: ORCL)** | price $107.13 at the 2026-11-27 close | latest reported quarter FY27 Q1 (ended 2026-08-31) | consensus snapshot 2026-11-28 | generated 2026-11-28 14:54 UTC
 
 > **How to read this.** Every figure is either *historical data* (SEC filings, exchange prices, FRED rates - with source and retrieval date in `data/manifest.json`), a *consensus forecast* (a dated Yahoo Finance snapshot), a *stated assumption* (`config.yaml`, with the derivation logged in `models/valuation_assumption_log.csv`) or a *model output*. The conclusion at the end is the output of a fixed voting rule - not a discretionary view. This is research, not investment advice.
 
@@ -99,7 +99,7 @@ Stress limits (assumptions in `config.yaml`): net debt/EBITDA <= 4.0x, interest 
 |  | Expected return | Median | 5th pct | 95th pct | P(loss) | ES (5%) | P(MDD>50%) |
 |---|---|---|---|---|---|---|---|
 | normal | 11.0% | 5.1% | -38.8% | 81.2% | 44.1% | -46.2% | 4.4% |
-| student_t | 10.5% | 6.1% | -37.4% | 72.6% | 42.0% | -49.7% | 3.8% |
+| student_t | 10.5% | 6.0% | -37.4% | 72.5% | 42.0% | -49.7% | 3.8% |
 | garch_t | 9.8% | 1.5% | -59.7% | 98.1% | 48.4% | -77.6% | 20.4% |
 | bootstrap | 10.8% | 6.5% | -36.4% | 73.3% | 41.7% | -45.0% | 4.0% |
 

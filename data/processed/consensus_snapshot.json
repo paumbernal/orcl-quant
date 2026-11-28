@@ -1,6 +1,6 @@
 {
   "ticker": "ORCL",
-  "retrieved_at_utc": "2026-11-28T04:04:41Z",
+  "retrieved_at_utc": "2026-11-28T14:54:08Z",
   "kind": "CONSENSUS",
   "source": "Yahoo Finance (aggregated sell-side consensus)",
   "earnings_estimate": {
@@ -190,9 +190,9 @@
     "enterpriseValue": 461376847872,
     "sharesOutstanding": 3117708046,
     "forwardEps": 11.05881,
-    "trailingEps": 6.38,
+    "trailingEps": 6.58,
     "forwardPE": 9.687299,
-    "trailingPE": 16.791534,
+    "trailingPE": 16.281155,
     "enterpriseToEbitda": 13.399,
     "enterpriseToRevenue": 6.428,
     "priceToSalesTrailing12Months": 4.6533666,
@@ -206,7 +206,7 @@
     "totalCash": 37077000192,
     "ebitda": 34432999424,
     "totalRevenue": 71776002048,
-    "dividendYield": 1.93,
+    "dividendYield": 1.87,
     "payoutRatio": 0.31350002
   },
   "next_earnings_date": "2026-12-14",
@@ -218,9 +218,9 @@
       "enterpriseValue": 3568129015808,
       "sharesOutstanding": 24147000000,
       "forwardEps": 16.60528,
-      "trailingEps": 9.31,
+      "trailingEps": 9.38,
       "forwardPE": 9.06278,
-      "trailingPE": 16.16434,
+      "trailingPE": 16.04371,
       "enterpriseToEbitda": 14.667,
       "enterpriseToRevenue": 9.862,
       "priceToSalesTrailing12Months": 10.043675,
@@ -234,7 +234,7 @@
       "totalCash": 97731002368,
       "ebitda": 243280003072,
       "totalRevenue": 361808003072,
-      "dividendYield": 0.67,
+      "dividendYield": 0.66,
       "payoutRatio": 0.0354
     },
     "MSFT": {
