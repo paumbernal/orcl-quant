@@ -1,6 +1,6 @@
 {
   "ticker": "ORCL",
-  "retrieved_at_utc": "2026-12-04T11:10:04Z",
+  "retrieved_at_utc": "2026-12-05T03:44:06Z",
   "kind": "CONSENSUS",
   "source": "Yahoo Finance (aggregated sell-side consensus)",
   "earnings_estimate": {
@@ -87,7 +87,7 @@
     "0q": {
       "current": 1.88999,
       "7daysAgo": 1.89,
-      "30daysAgo": 1.88909,
+      "30daysAgo": 1.89,
       "60daysAgo": 1.89225,
       "90daysAgo": 1.88946,
       "currency": "USD",
@@ -96,7 +96,7 @@
     "+1q": {
       "current": 2.02078,
       "7daysAgo": 2.02081,
-      "30daysAgo": 2.02238,
+      "30daysAgo": 2.02081,
       "60daysAgo": 2.02218,
       "90daysAgo": 2.06488,
       "currency": "USD",
@@ -105,18 +105,18 @@
     "0y": {
       "current": 8.15047,
       "7daysAgo": 8.15047,
-      "30daysAgo": 8.14059,
+      "30daysAgo": 8.1518,
       "60daysAgo": 8.1414,
-      "90daysAgo": 8.05313,
+      "90daysAgo": 8.06295,
       "currency": "USD",
       "methodology": "normalized"
     },
     "+1y": {
       "current": 11.05881,
       "7daysAgo": 11.05881,
-      "30daysAgo": 10.99155,
+      "30daysAgo": 11.06356,
       "60daysAgo": 10.99719,
-      "90daysAgo": 10.91494,
+      "90daysAgo": 10.96763,
       "currency": "USD",
       "methodology": "normalized"
     }
@@ -158,19 +158,19 @@
   "growth_estimates": {
     "0q": {
       "stockTrend": -0.16370001,
-      "indexTrend": 0.3042
+      "indexTrend": 0.3051
     },
     "+1q": {
       "stockTrend": 0.1289,
-      "indexTrend": 0.275
+      "indexTrend": 0.2738
     },
     "0y": {
       "stockTrend": 0.0682,
-      "indexTrend": 0.338
+      "indexTrend": 0.3369
     },
     "+1y": {
       "stockTrend": 0.3568,
-      "indexTrend": 0.1675
+      "indexTrend": 0.1683
     },
     "LTG": {
       "stockTrend": null,
@@ -178,24 +178,24 @@
     }
   },
   "price_targets": {
-    "current": 107.69,
+    "current": 97.52,
     "high": 400.0,
     "low": 110.0,
     "mean": 236.184,
     "median": 225.0
   },
   "info": {
-    "currentPrice": 107.69,
-    "marketCap": 335745974272,
-    "enterpriseValue": 463070134272,
+    "currentPrice": 97.52,
+    "marketCap": 304038871040,
+    "enterpriseValue": 432318742528,
     "sharesOutstanding": 3117708046,
     "forwardEps": 11.05881,
-    "trailingEps": 6.41,
-    "forwardPE": 9.737938,
-    "trailingPE": 16.800312,
-    "enterpriseToEbitda": 13.448,
-    "enterpriseToRevenue": 6.452,
-    "priceToSalesTrailing12Months": 4.677691,
+    "trailingEps": 5.78,
+    "forwardPE": 8.818308,
+    "trailingPE": 16.871971,
+    "enterpriseToEbitda": 12.555,
+    "enterpriseToRevenue": 6.023,
+    "priceToSalesTrailing12Months": 4.2359405,
     "beta": 1.813,
     "targetMeanPrice": 236.184,
     "targetHighPrice": 400.0,
@@ -213,17 +213,17 @@
   "next_quarter_eps_estimate": 1.89,
   "peers": {
     "NVDA": {
-      "currentPrice": 150.57,
-      "marketCap": 3635813810176,
-      "enterpriseValue": 3570057347072,
+      "currentPrice": 138.81,
+      "marketCap": 3351845011456,
+      "enterpriseValue": 3286570893312,
       "sharesOutstanding": 24147000000,
       "forwardEps": 16.60528,
-      "trailingEps": 9.24,
-      "forwardPE": 9.067598,
-      "trailingPE": 16.295456,
-      "enterpriseToEbitda": 14.675,
-      "enterpriseToRevenue": 9.867,
-      "priceToSalesTrailing12Months": 10.049014,
+      "trailingEps": 9.31,
+      "forwardPE": 8.359389,
+      "trailingPE": 14.909774,
+      "enterpriseToEbitda": 13.509,
+      "enterpriseToRevenue": 9.084,
+      "priceToSalesTrailing12Months": 9.2641535,
       "beta": 2.318,
       "targetMeanPrice": 239.10759,
       "targetHighPrice": 369.0,
@@ -238,17 +238,17 @@
       "payoutRatio": 0.0354
     },
     "MSFT": {
-      "currentPrice": 467.11,
-      "marketCap": 3468849577984,
-      "enterpriseValue": 3538271862784,
+      "currentPrice": 450.0,
+      "marketCap": 3341787594752,
+      "enterpriseValue": 3411209617408,
       "sharesOutstanding": 7426194552,
       "forwardEps": 24.22781,
       "trailingEps": 19.16,
-      "forwardPE": 19.27991,
-      "trailingPE": 24.379436,
-      "enterpriseToEbitda": 17.202,
-      "enterpriseToRevenue": 10.213,
-      "priceToSalesTrailing12Months": 10.012699,
+      "forwardPE": 18.573696,
+      "trailingPE": 23.486431,
+      "enterpriseToEbitda": 16.584,
+      "enterpriseToRevenue": 9.846,
+      "priceToSalesTrailing12Months": 9.64594,
       "beta": 1.057,
       "targetMeanPrice": 636.17645,
       "targetHighPrice": 870.0,
@@ -263,17 +263,17 @@
       "payoutRatio": 0.19
     },
     "AMZN": {
-      "currentPrice": 258.78,
-      "marketCap": 2798223884288,
-      "enterpriseValue": 2988839010304,
+      "currentPrice": 254.52,
+      "marketCap": 2752159940608,
+      "enterpriseValue": 2942775066624,
       "sharesOutstanding": 10813138306,
       "forwardEps": 10.92608,
       "trailingEps": 12.37,
-      "forwardPE": 23.684616,
-      "trailingPE": 20.919968,
-      "enterpriseToEbitda": 16.269,
-      "enterpriseToRevenue": 3.748,
-      "priceToSalesTrailing12Months": 3.5089426,
+      "forwardPE": 23.294724,
+      "trailingPE": 20.575586,
+      "enterpriseToEbitda": 16.018,
+      "enterpriseToRevenue": 3.69,
+      "priceToSalesTrailing12Months": 3.4511788,
       "beta": 1.46,
       "targetMeanPrice": 326.34033,
       "targetHighPrice": 405.0,
@@ -288,17 +288,17 @@
       "payoutRatio": 0.0
     },
     "GOOGL": {
-      "currentPrice": 291.71,
-      "marketCap": 3586282487808,
-      "enterpriseValue": 3489538768896,
+      "currentPrice": 285.39,
+      "marketCap": 3508584841216,
+      "enterpriseValue": 3411840598016,
       "sharesOutstanding": 5888000000,
       "forwardEps": 15.29738,
       "trailingEps": 19.15,
-      "forwardPE": 19.069277,
-      "trailingPE": 15.232898,
-      "enterpriseToEbitda": 18.81,
-      "enterpriseToRevenue": 7.407,
-      "priceToSalesTrailing12Months": 7.612604,
+      "forwardPE": 18.656136,
+      "trailingPE": 14.902873,
+      "enterpriseToEbitda": 18.391,
+      "enterpriseToRevenue": 7.242,
+      "priceToSalesTrailing12Months": 7.447675,
       "beta": 1.197,
       "targetMeanPrice": 394.38742,
       "targetHighPrice": 500.0,
