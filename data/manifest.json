@@ -3,8 +3,8 @@
     "file": "/home/runner/work/orcl-quant/orcl-quant/data/processed/consensus_snapshot.json",
     "kind": "CONSENSUS",
     "notes": "Forecasts are third-party opinions, not data. consensus_history.csv appends one row per period per run.",
-    "retrieved_at_utc": "2026-12-17T02:40:10Z",
-    "sha256": "631774992c292cbb66f5b666959ce4f8af56af80def46d41c4c0cd95efa7ce29",
+    "retrieved_at_utc": "2026-12-18T01:38:43Z",
+    "sha256": "0eae417e05f754690ffbd8d28f2ea4b4e9f1d830d4f01c481ed056045fa3c2e3",
     "source": "Yahoo Finance analyst consensus (forward EPS / revenue, revisions, price targets) - a dated SNAPSHOT, not history"
   },
   "earnings_events": {
@@ -24,7 +24,7 @@
     "kind": "HISTORICAL",
     "last_date": "2026-05-31",
     "notes": "",
-    "retrieved_at_utc": "2026-12-17T02:40:11Z",
+    "retrieved_at_utc": "2026-12-18T01:38:43Z",
     "rows": 16,
     "sha256": "6c723ddca130f997e29cc0e04cf7fb616e21d7a9beb90357919f09370d37513c",
     "source": "SEC EDGAR XBRL (10-K fiscal-year values)"
@@ -46,7 +46,7 @@
     "kind": "HISTORICAL",
     "last_date": "2026-08-31",
     "notes": "USD in $ millions. avail_date = first session reflecting the release (point-in-time safe).",
-    "retrieved_at_utc": "2026-12-17T02:40:11Z",
+    "retrieved_at_utc": "2026-12-18T01:38:43Z",
     "rows": 65,
     "sha256": "72ff4c52f15531fecbc076975fae38ee033de62152cdbcf15b1d711f358ce836",
     "source": "SEC EDGAR XBRL + Oracle earnings releases (derived ratios computed in analytics/fundamentals.py)"
@@ -66,11 +66,11 @@
     "file": "/home/runner/work/orcl-quant/orcl-quant/data/processed/ohlcv_ORCL.csv",
     "first_date": "2010-01-04",
     "kind": "HISTORICAL",
-    "last_date": "2026-12-16",
+    "last_date": "2026-12-17",
     "notes": "",
-    "retrieved_at_utc": "2026-12-17T02:39:49Z",
-    "rows": 4265,
-    "sha256": "0174abdfb1e2d1b2ddf254384f4d46c9ee89e032e2e9444583d5efc33ba89ad9",
+    "retrieved_at_utc": "2026-12-18T01:38:21Z",
+    "rows": 4266,
+    "sha256": "827c0c6dabbb79c00e2858bc4847aa7709c80588455cea2ff27e6270c26fb69c",
     "source": "Yahoo Finance via yfinance (auto_adjust=False; adj_close is dividend-adjusted)"
   },
   "peer_fundamentals": {
@@ -98,9 +98,9 @@
     "kind": "HISTORICAL",
     "last_date": "2026-12-16",
     "notes": "Benchmarks use total-return ETF proxies: SPY (S&P 500), QQQ (Nasdaq 100), SMH (semiconductors).",
-    "retrieved_at_utc": "2026-12-17T02:39:49Z",
+    "retrieved_at_utc": "2026-12-18T01:38:21Z",
     "rows": 4265,
-    "sha256": "9a9c9b93b72ff7280b959f6e805b756633900707132fb66c0784a40e3dd6c031",
+    "sha256": "8913bf9bb1062d3835490d94ef2c423589264efc9b5aa177185eba5a2b77d792",
     "source": "Yahoo Finance via yfinance (auto_adjust=False; adj_close is dividend-adjusted)",
     "tickers": [
       "ORCL",
@@ -119,7 +119,7 @@
     "kind": "HISTORICAL",
     "last_date": "2026-12-16",
     "notes": "Benchmarks use total-return ETF proxies: SPY (S&P 500), QQQ (Nasdaq 100), SMH (semiconductors).",
-    "retrieved_at_utc": "2026-12-17T02:39:49Z",
+    "retrieved_at_utc": "2026-12-18T01:38:21Z",
     "rows": 4265,
     "sha256": "b26e76c4d0ff75f8301d752c45a35e6b2a47cea8f0a26467fdefd6ba209c058f",
     "source": "Yahoo Finance via yfinance (auto_adjust=False; adj_close is dividend-adjusted)",
@@ -140,9 +140,9 @@
     "kind": "HISTORICAL",
     "last_date": "2026-12-16",
     "notes": "Benchmarks use total-return ETF proxies: SPY (S&P 500), QQQ (Nasdaq 100), SMH (semiconductors).",
-    "retrieved_at_utc": "2026-12-17T02:39:49Z",
+    "retrieved_at_utc": "2026-12-18T01:38:21Z",
     "rows": 4265,
-    "sha256": "f2debdc842aabf7083878a83d41f818109b081153017a022fc1a076bcb8a2e2a",
+    "sha256": "bd921d59fd3ebc03e4796b37e5548ab8e93b84fc955d238320fc30819fabf932",
     "source": "Yahoo Finance via yfinance (auto_adjust=False; adj_close is dividend-adjusted)",
     "tickers": [
       "ORCL",
@@ -161,9 +161,9 @@
     "kind": "HISTORICAL",
     "last_date": "2026-12-16",
     "notes": "Annualised decimal rates, forward-filled to trading days. rf_3m is used for Sharpe/Sortino/alpha, rf_10y for the DCF.",
-    "retrieved_at_utc": "2026-12-17T02:40:08Z",
+    "retrieved_at_utc": "2026-12-18T01:38:41Z",
     "rows": 4265,
-    "sha256": "4574baa602159dbef65690e6b708b97de6329736a9891defd6bc3c0140cfd046",
+    "sha256": "c172fc345b7677d3893dbc710f8b8301bed4e92364096163ed70915174e16a2c",
     "source": "FRED (DGS3MO, DGS10) - Board of Governors of the Federal Reserve System"
   },
   "sec_companyfacts_raw": {
