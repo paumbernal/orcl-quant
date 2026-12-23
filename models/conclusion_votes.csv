@@ -1,5 +1,5 @@
 vote,value,evidence
-Valuation (scenario-implied value vs price),1,"base +44%, probability-weighted +75% (thresholds +/-15%)"
+Valuation (scenario-implied value vs price),1,"base +43%, probability-weighted +74% (thresholds +/-15%)"
 Quantitative score,0,"score 40.3 (bull >= 60, bear <= 40)"
 Experimental signal,1,state BULLISH
 Cash conversion,-1,"TTM FCF margin -40%, YoY change -30pp"
