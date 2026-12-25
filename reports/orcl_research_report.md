@@ -1,21 +1,21 @@
 # ORCL Quantitative Investment & AI Valuation Lab - Research Report
 
-**Oracle Corporation (NYSE: ORCL)** | price $117.82 at the 2026-12-23 close | latest reported quarter FY27 Q1 (ended 2026-08-31) | consensus snapshot 2026-12-24 | generated 2026-12-24 02:52 UTC
+**Oracle Corporation (NYSE: ORCL)** | price $120.04 at the 2026-12-24 close | latest reported quarter FY27 Q1 (ended 2026-08-31) | consensus snapshot 2026-12-25 | generated 2026-12-25 02:42 UTC
 
 > **How to read this.** Every figure is either *historical data* (SEC filings, exchange prices, FRED rates - with source and retrieval date in `data/manifest.json`), a *consensus forecast* (a dated Yahoo Finance snapshot), a *stated assumption* (`config.yaml`, with the derivation logged in `models/valuation_assumption_log.csv`) or a *model output*. The conclusion at the end is the output of a fixed voting rule - not a discretionary view. This is research, not investment advice.
 
 **Central question:** can Oracle's AI/cloud growth justify its valuation and rapidly rising capital requirements, and what does a quantitative model imply about risk/reward?
 
-**Short answer.** Growth is real and accelerating (revenue 30% YoY, OCI 121%, backlog $664bn) and is reaching operating income and operating cash flow - but not free cash flow (TTM FCF margin -40%, capex 1.6x operating cash flow), so the build-out is being financed by debt (net debt/EBITDA 2.6x), customer prepayments and equity (shares outstanding +6.4% YoY). The scenario model values the stock at $87 / $174 / $411 (bear / base / bull) against $118; the statistical models find essentially no out-of-sample predictability; the quantitative score is 41/100. **Model-driven conclusion: Neutral** (vote total +1).
+**Short answer.** Growth is real and accelerating (revenue 30% YoY, OCI 121%, backlog $664bn) and is reaching operating income and operating cash flow - but not free cash flow (TTM FCF margin -40%, capex 1.6x operating cash flow), so the build-out is being financed by debt (net debt/EBITDA 2.6x), customer prepayments and equity (shares outstanding +6.4% YoY). The scenario model values the stock at $87 / $174 / $410 (bear / base / bull) against $120; the statistical models find essentially no out-of-sample predictability; the quantitative score is 41/100. **Model-driven conclusion: Neutral** (vote total +1).
 
 
 ## 1. What is driving ORCL's stock?
 
-**1. Market and sector factors explain only about a third of daily variance.** A four-factor regression (market, tech tilt, semiconductors/AI, hyperscalers) has R2 = 34% over 4,269 days; the market beta is 1.03 (t=31) and the semiconductor/AI loading 0.11 (t=2.8). The rolling loadings swing widely (chart: *Rolling 252-day factor loadings*), so full-sample numbers describe an average that no single year resembles.
+**1. Market and sector factors explain only about a third of daily variance.** A four-factor regression (market, tech tilt, semiconductors/AI, hyperscalers) has R2 = 34% over 4,270 days; the market beta is 1.03 (t=31) and the semiconductor/AI loading 0.11 (t=2.8). The rolling loadings swing widely (chart: *Rolling 252-day factor loadings*), so full-sample numbers describe an average that no single year resembles.
 
 **2. Earnings events dominate the stock-specific part.** Across 63 releases the mean absolute one-day abnormal return is 6.1% (range -13% to +35%) while the mean is +0.10% (p=0.93). The size of the EPS beat/miss has no statistically significant rank relationship with the reaction (rho=0.11, p=0.40); the change in revenue-growth momentum has rho=0.32 (p=0.01). In other words, the market is trading growth trajectory, backlog and capital intensity, not the quarterly EPS print.
 
-**3. The stock has recently moved broadly in line with its peers.** Divergence episodes versus an AI/cloud peer basket: 2026-07-14 to 2026-07-29: underperforming peers (-32% peak relative); 2026-07-31 to 2026-08-11: underperforming peers (-28% peak relative); 2026-08-14 to 2026-09-22: underperforming peers (-42% peak relative). Latest technical state: price below the 200-day average, RSI 56, in the neutral 30-70 band, 52% below the 52-week high, ATR 5.5% of price. Annualised volatility is 62% (252-day) and the stock is 64% below its running peak.
+**3. The stock has recently moved broadly in line with its peers.** Divergence episodes versus an AI/cloud peer basket: 2026-07-14 to 2026-07-29: underperforming peers (-32% peak relative); 2026-07-31 to 2026-08-11: underperforming peers (-28% peak relative); 2026-08-14 to 2026-09-22: underperforming peers (-42% peak relative). Latest technical state: price below the 200-day average, RSI 58, in the neutral 30-70 band, 51% below the 52-week high, ATR 5.2% of price. Annualised volatility is 62% (252-day) and the stock is 63% below its running peak.
 
 **4. Fundamentals trajectory.** Revenue 30% YoY, OCI 121%, operating income 57%, but gross-margin proxy 60.4% (down from 70.6% two years ago) and FCF margin -40%. The variables the market appears to price are therefore (i) the pace of OCI/backlog conversion, (ii) the funding of the capex programme and (iii) the margin and asset turnover the new capacity will earn.
 
@@ -23,23 +23,23 @@
 
 ## 2. Is the current valuation justified?
 
-**Relative to its own history**, Oracle trades at 18.5x trailing GAAP earnings (14th percentile of the last 10 years), 13.4x EV/EBITDA (26th) and 6.4x EV/revenue (43rd). Versus AI/cloud peers (Yahoo, current) its forward P/E is 10.8x against 18.9x median - but its EV multiples carry a $97bn net-debt burden and its capital intensity is far higher.
+**Relative to its own history**, Oracle trades at 18.8x trailing GAAP earnings (18th percentile of the last 10 years), 13.6x EV/EBITDA (27th) and 6.4x EV/revenue (45th). Versus AI/cloud peers (Yahoo, current) its forward P/E is 11.0x against 19.1x median - but its EV multiples carry a $97bn net-debt burden and its capital intensity is far higher.
 
 **Scenario valuation** (four methods blended with the weights in `config.yaml`; DCF 40%):
 
 |  | DCF | Forward P/E | EV/EBITDA | EV/Revenue | Blended | Upside vs price |
 |---|---|---|---|---|---|---|
-| Bear | $39 | $96 | $136 | $126 | $87 | -26% |
-| Base | $176 | $165 | $192 | $162 | $174 | +48% |
-| Bull | $646 | $277 | $271 | $217 | $411 | +249% |
+| Bear | $39 | $96 | $136 | $126 | $87 | -27% |
+| Base | $175 | $165 | $192 | $162 | $174 | +45% |
+| Bull | $643 | $277 | $271 | $217 | $410 | +242% |
 
-Probability-weighted value (25%/50%/25%): **$212** (+80% vs price). Base-case blended value is +48% vs price, i.e. the price sits **below** the base case. The scenario spread is wide and right-skewed (bear -26%, bull +249%) because growth, margin and capital intensity compound.
+Probability-weighted value (25%/50%/25%): **$211** (+76% vs price). Base-case blended value is +45% vs price, i.e. the price sits **below** the base case. The scenario spread is wide and right-skewed (bear -27%, bull +242%) because growth, margin and capital intensity compound.
 
-**What the price implies (reverse DCF).** Holding every other base-case assumption fixed, today's price is consistent with OCI growth running -6.7pp per year relative to the base path from FY29 (FY31 revenue $219bn vs $246bn in the base case), or with a terminal EBITDA margin of 35.4% vs 41.3%.
+**What the price implies (reverse DCF).** Holding every other base-case assumption fixed, today's price is consistent with OCI growth running -6.3pp per year relative to the base path from FY29 (FY31 revenue $221bn vs $246bn in the base case), or with a terminal EBITDA margin of 35.7% vs 41.3%.
 
-**Sensitivity of the base-case DCF ($176 per share):** +5pp/yr OCI growth from FY29 = $53; -5pp = -$44; +/-3pp terminal EBITDA margin = $29 / -$29; +/-0.5pp WACC = $23 / -$20.
+**Sensitivity of the base-case DCF ($175 per share):** +5pp/yr OCI growth from FY29 = $53; -5pp = -$44; +/-3pp terminal EBITDA margin = $29 / -$29; +/-0.5pp WACC = $23 / -$20.
 
-**Is the valuation justified?** On this model the current price is less than the base-case value, so the market is discounting a path somewhat worse than the base case. The answer is **conditional**: the valuation is justified if OCI growth and margins stay within a few points of the base path *and* the capital intensity converges toward hyperscaler levels; it is not if the bear drivers materialise (value $87). Terminal value is 78% of base-case EV, so the answer hinges on the post-FY36 business and the 9.4% cost of capital.
+**Is the valuation justified?** On this model the current price is less than the base-case value, so the market is discounting a path somewhat worse than the base case. The answer is **conditional**: the valuation is justified if OCI growth and margins stay within a few points of the base path *and* the capital intensity converges toward hyperscaler levels; it is not if the bear drivers materialise (value $87). Terminal value is 78% of base-case EV, so the answer hinges on the post-FY36 business and the 9.5% cost of capital.
 
 *Methodological caveat:* the multiple-based methods use Oracle's own historical multiples, earned when capex ran at a median 4% of revenue (now 105%); they likely flatter a capital-heavy Oracle, which is why they exceed the DCF in the bear case.
 
@@ -88,9 +88,9 @@ Stress limits (assumptions in `config.yaml`): net debt/EBITDA <= 4.0x, interest 
 
 ## 5. What does the quantitative model say?
 
-**Investment score: 41/100 (neutral).** Components (0-100): growth 89, valuation 49, momentum 7, cash flow 34, balance sheet 25, market risk 2. A polarised picture: growth near the top of Oracle's own history while momentum, balance sheet, market risk near the bottom. Historically the score did not sort future returns in the intended direction (attractive-minus-unattractive Newey-West t-stats: 63d -0.0, 126d -2.3, 252d -2.2); weights were fixed in advance and not tuned. Under 500 random re-weightings the latest score ranges 30-51.
+**Investment score: 41/100 (neutral).** Components (0-100): growth 89, valuation 47, momentum 9, cash flow 34, balance sheet 25, market risk 2. A polarised picture: growth near the top of Oracle's own history while momentum, balance sheet, market risk near the bottom. Historically the score did not sort future returns in the intended direction (attractive-minus-unattractive Newey-West t-stats: 63d -0.0, 126d -2.2, 252d -2.2); weights were fixed in advance and not tuned. Under 500 random re-weightings the latest score ranges 30-51.
 
-**Experimental five-state signal: BULLISH.** Composite of momentum, valuation, earnings-surprise proxy, OCI growth, RPO growth and FCF trend (equal weights, thresholds from the training sample only). Honest backtest (next-open execution, 10 bp per side, long-only): out of sample after 2022-12-31, strategy Sharpe 0.20 vs ORCL buy-and-hold 0.36, Nasdaq 100 1.03, S&P 500 0.93; CAGR 5.8% vs 11.1%. A placebo that randomly re-orders the strategy's own exposures matches its Sharpe 47% of the time - **no demonstrable timing skill**. This is a research exercise, not a trading strategy.
+**Experimental five-state signal: BULLISH.** Composite of momentum, valuation, earnings-surprise proxy, OCI growth, RPO growth and FCF trend (equal weights, thresholds from the training sample only). Honest backtest (next-open execution, 10 bp per side, long-only): out of sample after 2022-12-31, strategy Sharpe 0.21 vs ORCL buy-and-hold 0.37, Nasdaq 100 1.04, S&P 500 0.94; CAGR 6.1% vs 11.6%. A placebo that randomly re-orders the strategy's own exposures matches its Sharpe 46% of the time - **no demonstrable timing skill**. This is a research exercise, not a trading strategy.
 
 **Statistical factor models.** In-sample R2 of the earnings-window regressions rises with every added variable (32% -> 62%) while leave-one-out R2 falls (24% -> -69%): overfitting at small N. The walk-forward model of the next 63-day excess return has out-of-sample R2 of -4.7% versus a constant forecast (information coefficient 0.05, Diebold-Mariano p=0.40). **The data do not support a claim that observable factors predict ORCL's returns**; the factor models describe, they do not forecast.
 
@@ -99,9 +99,9 @@ Stress limits (assumptions in `config.yaml`): net debt/EBITDA <= 4.0x, interest 
 |  | Expected return | Median | 5th pct | 95th pct | P(loss) | ES (5%) | P(MDD>50%) |
 |---|---|---|---|---|---|---|---|
 | normal | 11.1% | 5.2% | -39.0% | 81.9% | 44.1% | -46.4% | 4.5% |
-| student_t | 10.6% | 6.3% | -37.0% | 73.1% | 41.8% | -49.7% | 3.9% |
-| garch_t | 14.2% | 4.1% | -50.9% | 87.6% | 45.3% | -69.1% | 13.6% |
-| bootstrap | 9.0% | 4.8% | -37.9% | 69.6% | 43.6% | -46.0% | 4.4% |
+| student_t | 10.6% | 6.3% | -37.4% | 72.9% | 41.9% | -49.4% | 3.7% |
+| garch_t | 10.6% | 4.1% | -49.5% | 86.1% | 45.0% | -67.9% | 12.9% |
+| bootstrap | 8.9% | 4.7% | -37.6% | 70.2% | 43.8% | -45.9% | 4.4% |
 
 A normal distribution understates tail risk for this stock (excess kurtosis 30; 17 days beyond -4 sd vs 0.14 expected), and volatility clusters, so the GARCH and bootstrap rows are the more realistic ones.
 
@@ -111,28 +111,28 @@ A normal distribution understates tail risk for this stock (excess kurtosis 30; 
 - **Asset turnover improving toward hyperscaler levels.** The base case converges net PP&E/revenue to 1.02x; the bull case assumes 0.86x. Every +3pp of terminal EBITDA margin is worth $29 per share.
 - **Free-cash-flow inflection.** The base case turns unlevered FCF positive in FY30E (bull FY31E); evidence of capex peaking below operating cash flow would remove the main reason the stock trades at a discount to the model.
 - **Lower discount rate / risk premium.** -0.5pp on WACC is worth $23 per share; the stock's beta has been 2.2 on a rolling year, so a calmer tape matters.
-- **Mean reversion in sentiment.** The stock is 64% below its high, momentum and risk components of the score are near historical lows, and sell-side targets average $204 (range $100-$400) - but targets are opinions, and the score history shows low momentum has not reliably preceded rebounds.
+- **Mean reversion in sentiment.** The stock is 63% below its high, momentum and risk components of the score are near historical lows, and sell-side targets average $204 (range $100-$400) - but targets are opinions, and the score history shows low momentum has not reliably preceded rebounds.
 
 ## 7. Biggest downside risks
 
-- **Growth fades faster than backlog implies.** Bear-case value $87 (-26%): analyst-low revenue, OCI growth reverting at its pre-AI persistence, margin at the 25th percentile of its history. -5pp/yr of OCI growth costs -$44 per share.
+- **Growth fades faster than backlog implies.** Bear-case value $87 (-27%): analyst-low revenue, OCI growth reverting at its pre-AI persistence, margin at the 25th percentile of its history. -5pp/yr of OCI growth costs -$44 per share.
 - **Capex and depreciation outrun revenue.** Capex is 1.6x operating cash flow; the gross-margin proxy has fallen 10pp in two years and depreciation is 17% of revenue and rising as construction-in-progress enters service.
 - **Financing risk.** The base-case funding gap peaks at $91bn (bear: interest cover falls to 2.5x vs a 3.0x floor). A closed or expensive debt/equity market, or a rating downgrade, hits both the cost of capital and the ability to deliver contracted capacity. Equity dilution is already visible (+6.4% shares YoY).
 - **Counterparty and concentration risk.** RPO is 9.3x revenue and a small number of very large contracts can dominate it (cannot be verified from public data). Contract cancellation, renegotiation or customer financing stress would reduce conversion without any change in reported RPO until it is recognised.
-- **Earnings-event and tail risk.** The average absolute earnings-day move is 6.1%; the worst was -13%. The simulated one-year 5th-percentile return is -51% (GARCH-t) with an expected shortfall of -69% and a 14% chance of a >50% intra-year drawdown. Realised 99% VaR was breached 69 times in 4,017 days vs 40 expected.
+- **Earnings-event and tail risk.** The average absolute earnings-day move is 6.1%; the worst was -13%. The simulated one-year 5th-percentile return is -50% (GARCH-t) with an expected shortfall of -68% and a 13% chance of a >50% intra-year drawdown. Realised 99% VaR was breached 69 times in 4,018 days vs 40 expected.
 - **Valuation-multiple contraction.** Multiples are anchored on Oracle's capital-light history; if the market re-rates Oracle as an infrastructure utility-like business, EV/EBITDA could converge below the 13.3x bear-case anchor.
 
 ## 8. What price range does the scenario model imply?
 
-The scenario model implies a **blended value range of $87 - $411** with a base case of **$174** (DCF only: $39 / $176 / $646), and a probability-weighted value of **$212**. The current price is $117.82.
+The scenario model implies a **blended value range of $87 - $410** with a base case of **$174** (DCF only: $39 / $175 / $643), and a probability-weighted value of **$211**. The current price is $120.04.
 
 |  | DCF | Forward P/E | EV/EBITDA | EV/Revenue | Blended | Upside vs price |
 |---|---|---|---|---|---|---|
-| Bear | $39 | $96 | $136 | $126 | $87 | -26% |
-| Base | $176 | $165 | $192 | $162 | $174 | +48% |
-| Bull | $646 | $277 | $271 | $217 | $411 | +249% |
+| Bear | $39 | $96 | $136 | $126 | $87 | -27% |
+| Base | $175 | $165 | $192 | $162 | $174 | +45% |
+| Bull | $643 | $277 | $271 | $217 | $410 | +242% |
 
-For comparison: the Monte Carlo 12-month price distribution (GARCH-t, current price as start) has a 5th / median / 95th percentile of $58 / $123 / $221; sell-side targets are $100 / $204 / $400 (low / mean / high; consensus snapshot, not data). The scenario values describe what the business is worth under stated assumptions, the Monte Carlo describes where the *price* may trade; they answer different questions.
+For comparison: the Monte Carlo 12-month price distribution (GARCH-t, current price as start) has a 5th / median / 95th percentile of $61 / $125 / $223; sell-side targets are $100 / $204 / $400 (low / mean / high; consensus snapshot, not data). The scenario values describe what the business is worth under stated assumptions, the Monte Carlo describes where the *price* may trade; they answer different questions.
 
 **Researcher degrees of freedom (disclosed).** Modelling choices made *after* seeing an intermediate result, and why:
 1. *Scenario positions.* A first version put every scenario driver at the 10th/90th percentile of its range simultaneously; that produced implausible joint extremes (bull value above $1,000/share, bear equity worth roughly zero). Drivers were moved to inter-quartile positions (`valuation.scenario_position`, `margin_percentiles`) - a judgement about joint plausibility, not a fit to the current price.
@@ -165,7 +165,7 @@ Method weights, scenario probabilities, score weights, signal components/quantil
 
 | Vote | Score | Evidence |
 |---|---|---|
-| Valuation (scenario-implied value vs price) | +1 | base +48%, probability-weighted +80% (thresholds +/-15%) |
+| Valuation (scenario-implied value vs price) | +1 | base +45%, probability-weighted +76% (thresholds +/-15%) |
 | Quantitative score | +0 | score 41.2 (bull >= 60, bear <= 40) |
 | Experimental signal | +1 | state BULLISH |
 | Cash conversion | -1 | TTM FCF margin -40%, YoY change -30pp |
@@ -175,4 +175,4 @@ Rule: Bull if the vote total >= +2, Bear if <= -2, otherwise Neutral (five votes
 
 > ## Investment conclusion: **Neutral**
 >
-> *This conclusion is model-driven, not subjective: it is the output of the five-vote rule above applied to the model outputs on 2026-12-23. Positive: valuation, experimental signal. Negative: cash conversion. Neutral: quantitative score, balance sheet. It changes only when a model output or a stated threshold changes. Not investment advice.*
+> *This conclusion is model-driven, not subjective: it is the output of the five-vote rule above applied to the model outputs on 2026-12-24. Positive: valuation, experimental signal. Negative: cash conversion. Neutral: quantitative score, balance sheet. It changes only when a model output or a stated threshold changes. Not investment advice.*
