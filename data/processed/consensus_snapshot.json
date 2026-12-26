@@ -1,6 +1,6 @@
 {
   "ticker": "ORCL",
-  "retrieved_at_utc": "2026-12-25T02:42:22Z",
+  "retrieved_at_utc": "2026-12-26T02:30:29Z",
   "kind": "CONSENSUS",
   "source": "Yahoo Finance (aggregated sell-side consensus)",
   "earnings_estimate": {
@@ -162,7 +162,7 @@
     },
     "+1q": {
       "stockTrend": 0.0173,
-      "indexTrend": 0.2702
+      "indexTrend": 0.2701
     },
     "0y": {
       "stockTrend": 0.075,
@@ -170,7 +170,7 @@
     },
     "+1y": {
       "stockTrend": 0.32509997,
-      "indexTrend": 0.1683
+      "indexTrend": 0.1684
     },
     "LTG": {
       "stockTrend": null,
@@ -234,7 +234,7 @@
       "totalCash": 76730998784,
       "ebitda": 243280003072,
       "totalRevenue": 361808003072,
-      "dividendYield": 0.73,
+      "dividendYield": 0.71,
       "payoutRatio": 0.0559
     },
     "MSFT": {
@@ -242,9 +242,9 @@
       "marketCap": 3465285206016,
       "enterpriseValue": 3534707228672,
       "sharesOutstanding": 7426194552,
-      "forwardEps": 24.22781,
+      "forwardEps": 24.20376,
       "trailingEps": 19.16,
-      "forwardPE": 19.2601,
+      "forwardPE": 19.279236,
       "trailingPE": 24.354385,
       "enterpriseToEbitda": 17.185,
       "enterpriseToRevenue": 10.203,
@@ -259,7 +259,7 @@
       "totalCash": 64509001728,
       "ebitda": 205690994688,
       "totalRevenue": 346444988416,
-      "dividendYield": 0.89,
+      "dividendYield": 0.84,
       "payoutRatio": 0.19
     },
     "AMZN": {
@@ -268,9 +268,9 @@
       "enterpriseValue": 3155685539840,
       "sharesOutstanding": 10813138306,
       "forwardEps": 10.93135,
-      "trailingEps": 12.35,
+      "trailingEps": 12.37,
       "forwardPE": 25.084734,
-      "trailingPE": 22.203238,
+      "trailingPE": 22.16734,
       "enterpriseToEbitda": 17.177,
       "enterpriseToRevenue": 3.957,
       "priceToSalesTrailing12Months": 3.7181664,
@@ -292,10 +292,10 @@
       "marketCap": 3601035427840,
       "enterpriseValue": 3504291446784,
       "sharesOutstanding": 5888000000,
-      "forwardEps": 15.39839,
-      "trailingEps": 19.33,
-      "forwardPE": 19.02212,
-      "trailingPE": 15.153131,
+      "forwardEps": 15.46639,
+      "trailingEps": 19.13,
+      "forwardPE": 18.938486,
+      "trailingPE": 15.311553,
       "enterpriseToEbitda": 18.889,
       "enterpriseToRevenue": 7.439,
       "priceToSalesTrailing12Months": 7.64392,
@@ -309,7 +309,7 @@
       "totalCash": 265098002432,
       "ebitda": 185515999232,
       "totalRevenue": 471097999360,
-      "dividendYield": 0.31,
+      "dividendYield": 0.3,
       "payoutRatio": 0.044899996
     }
   }

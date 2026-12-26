@@ -3,8 +3,8 @@
     "file": "/home/runner/work/orcl-quant/orcl-quant/data/processed/consensus_snapshot.json",
     "kind": "CONSENSUS",
     "notes": "Forecasts are third-party opinions, not data. consensus_history.csv appends one row per period per run.",
-    "retrieved_at_utc": "2026-12-25T02:42:24Z",
-    "sha256": "1b36f504177fc8d9067ffdc17ca5e2525a9559676a3f3ca2691fce647c4ab0e7",
+    "retrieved_at_utc": "2026-12-26T02:30:30Z",
+    "sha256": "de94eb9f56f099e75d060d0577d9b960fab76dd10a30a29120ececcc119788e6",
     "source": "Yahoo Finance analyst consensus (forward EPS / revenue, revisions, price targets) - a dated SNAPSHOT, not history"
   },
   "earnings_events": {
@@ -24,7 +24,7 @@
     "kind": "HISTORICAL",
     "last_date": "2026-05-31",
     "notes": "",
-    "retrieved_at_utc": "2026-12-25T02:42:24Z",
+    "retrieved_at_utc": "2026-12-26T02:30:30Z",
     "rows": 16,
     "sha256": "6c723ddca130f997e29cc0e04cf7fb616e21d7a9beb90357919f09370d37513c",
     "source": "SEC EDGAR XBRL (10-K fiscal-year values)"
@@ -46,7 +46,7 @@
     "kind": "HISTORICAL",
     "last_date": "2026-08-31",
     "notes": "USD in $ millions. avail_date = first session reflecting the release (point-in-time safe).",
-    "retrieved_at_utc": "2026-12-25T02:42:24Z",
+    "retrieved_at_utc": "2026-12-26T02:30:30Z",
     "rows": 65,
     "sha256": "72ff4c52f15531fecbc076975fae38ee033de62152cdbcf15b1d711f358ce836",
     "source": "SEC EDGAR XBRL + Oracle earnings releases (derived ratios computed in analytics/fundamentals.py)"
@@ -68,9 +68,9 @@
     "kind": "HISTORICAL",
     "last_date": "2026-12-24",
     "notes": "",
-    "retrieved_at_utc": "2026-12-25T02:42:16Z",
+    "retrieved_at_utc": "2026-12-26T02:30:25Z",
     "rows": 4271,
-    "sha256": "f20643e6b990bc539da08974f995f7c7475d14446338e528a5c35c0b99835a4a",
+    "sha256": "460373e1b8f79a4ea126ad3d9cbb72899eb3faaf520c11f104f3c7c604e15579",
     "source": "Yahoo Finance via yfinance (auto_adjust=False; adj_close is dividend-adjusted)"
   },
   "peer_fundamentals": {
@@ -98,9 +98,9 @@
     "kind": "HISTORICAL",
     "last_date": "2026-12-24",
     "notes": "Benchmarks use total-return ETF proxies: SPY (S&P 500), QQQ (Nasdaq 100), SMH (semiconductors).",
-    "retrieved_at_utc": "2026-12-25T02:42:16Z",
+    "retrieved_at_utc": "2026-12-26T02:30:25Z",
     "rows": 4271,
-    "sha256": "7edf25b7a1db0659d6f0c68432be52884e2c637f4b2725f2e9343d292be118a7",
+    "sha256": "4822d149efcfdf0cc7645365b863ea7e802474c7ba915bddc631c90d73faa635",
     "source": "Yahoo Finance via yfinance (auto_adjust=False; adj_close is dividend-adjusted)",
     "tickers": [
       "ORCL",
@@ -119,7 +119,7 @@
     "kind": "HISTORICAL",
     "last_date": "2026-12-24",
     "notes": "Benchmarks use total-return ETF proxies: SPY (S&P 500), QQQ (Nasdaq 100), SMH (semiconductors).",
-    "retrieved_at_utc": "2026-12-25T02:42:16Z",
+    "retrieved_at_utc": "2026-12-26T02:30:25Z",
     "rows": 4271,
     "sha256": "15b9221192cff7d419120dd489f1e799f5698addfa790dd5350ed1f061978b1a",
     "source": "Yahoo Finance via yfinance (auto_adjust=False; adj_close is dividend-adjusted)",
@@ -140,7 +140,7 @@
     "kind": "HISTORICAL",
     "last_date": "2026-12-24",
     "notes": "Benchmarks use total-return ETF proxies: SPY (S&P 500), QQQ (Nasdaq 100), SMH (semiconductors).",
-    "retrieved_at_utc": "2026-12-25T02:42:16Z",
+    "retrieved_at_utc": "2026-12-26T02:30:25Z",
     "rows": 4271,
     "sha256": "689ebf21802af33f154ac0a7bb1edb23e417ec70f7c83e9bef633ae2e9128dd7",
     "source": "Yahoo Finance via yfinance (auto_adjust=False; adj_close is dividend-adjusted)",
@@ -161,7 +161,7 @@
     "kind": "HISTORICAL",
     "last_date": "2026-12-24",
     "notes": "Annualised decimal rates, forward-filled to trading days. rf_3m is used for Sharpe/Sortino/alpha, rf_10y for the DCF.",
-    "retrieved_at_utc": "2026-12-25T02:42:22Z",
+    "retrieved_at_utc": "2026-12-26T02:30:29Z",
     "rows": 4271,
     "sha256": "923708e7d5361bafa545e8ab9c6a2f5cf8f9a27b5ab5b7d4534fe8062b488fbd",
     "source": "FRED (DGS3MO, DGS10) - Board of Governors of the Federal Reserve System"

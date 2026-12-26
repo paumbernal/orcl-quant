@@ -25,10 +25,10 @@ all,Interest rate on existing net debt,4.4% -> 6.5%,DATA,"TTM interest expense /
 bear,"Valuation multiples (P/E, EV/EBITDA, EV/Revenue)",19.6x / 13.3x / 5.7x,DATA,25th percentile of Oracle's own trailing multiples over 10 years (today 18.8x / 13.6x / 6.4x).
 base,"Valuation multiples (P/E, EV/EBITDA, EV/Revenue)",27.5x / 16.6x / 6.6x,DATA,50th percentile of Oracle's own trailing multiples over 10 years (today 18.8x / 13.6x / 6.4x).
 bull,"Valuation multiples (P/E, EV/EBITDA, EV/Revenue)",37.5x / 20.4x / 8.0x,DATA,75th percentile of Oracle's own trailing multiples over 10 years (today 18.8x / 13.6x / 6.4x).
-bear,Revenue FY27 ($m),"89,962",CONSENSUS,Lowest analyst estimate in the snapshot (2026-12-25).
+bear,Revenue FY27 ($m),"89,962",CONSENSUS,Lowest analyst estimate in the snapshot (2026-12-26).
 base,Revenue FY27 ($m),"91,134",CONSENSUS,Mean of 39 analysts.
 bull,Revenue FY27 ($m),"92,782",CONSENSUS,Highest analyst estimate in the snapshot.
-bear,Revenue FY28 ($m),"124,309",CONSENSUS,Lowest analyst estimate in the snapshot (2026-12-25).
+bear,Revenue FY28 ($m),"124,309",CONSENSUS,Lowest analyst estimate in the snapshot (2026-12-26).
 base,Revenue FY28 ($m),"132,110",CONSENSUS,Mean of 40 analysts.
 bull,Revenue FY28 ($m),"143,826",CONSENSUS,Highest analyst estimate in the snapshot.
 bear,Terminal growth,2.0%,SCENARIO,Stated scenario assumption; must stay below the 10-year Treasury yield (5.02%) and long-run nominal GDP growth.
