@@ -1,6 +1,6 @@
 {
   "ticker": "ORCL",
-  "retrieved_at_utc": "2027-01-01T03:00:38Z",
+  "retrieved_at_utc": "2027-01-02T02:49:02Z",
   "kind": "CONSENSUS",
   "source": "Yahoo Finance (aggregated sell-side consensus)",
   "earnings_estimate": {
@@ -158,19 +158,19 @@
   "growth_estimates": {
     "0q": {
       "stockTrend": 0.15609999,
-      "indexTrend": 0.3048
+      "indexTrend": 0.27
     },
     "+1q": {
       "stockTrend": 0.0173,
-      "indexTrend": 0.2702
+      "indexTrend": 0.2156
     },
     "0y": {
       "stockTrend": 0.075,
-      "indexTrend": 0.3343
+      "indexTrend": 0.16860001
     },
     "+1y": {
       "stockTrend": 0.32509997,
-      "indexTrend": 0.1685
+      "indexTrend": 0.16790001
     },
     "LTG": {
       "stockTrend": null,
@@ -206,7 +206,7 @@
     "totalCash": 34737999872,
     "ebitda": 39654998016,
     "totalRevenue": 77808001024,
-    "dividendYield": 1.76,
+    "dividendYield": 1.8,
     "payoutRatio": 0.3413
   },
   "next_earnings_date": "2027-03-11",
@@ -234,7 +234,7 @@
       "totalCash": 76730998784,
       "ebitda": 243280003072,
       "totalRevenue": 361808003072,
-      "dividendYield": 0.73,
+      "dividendYield": 0.74,
       "payoutRatio": 0.0559
     },
     "MSFT": {
@@ -259,7 +259,7 @@
       "totalCash": 64509001728,
       "ebitda": 205690994688,
       "totalRevenue": 346444988416,
-      "dividendYield": 0.85,
+      "dividendYield": 0.86,
       "payoutRatio": 0.19
     },
     "AMZN": {
